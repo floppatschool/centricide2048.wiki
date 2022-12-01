@@ -1,0 +1,1 @@
+![](file:///media/removable/Samsung%20USB/b.jpg)
