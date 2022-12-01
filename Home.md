@@ -1,1 +1,1 @@
-![](file:///media/removable/Samsung%20USB/b.jpg)
+![](https://static.wikia.nocookie.net/youtube/images/c/c0/JregIcon.jpg/revision/latest?cb=20220824145204)
